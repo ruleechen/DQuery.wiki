@@ -12,12 +12,11 @@ The full query clause format:
         "name": "isnull",
         "params": ["bYUNb"]
     },
-    items: [{
+    "items": [{
         // children clauses
     }]
 }
 ```
 * "_condition_" supports "**and**", "**or**"
 * "_operator_" supports "**=**", "**<>**", "**>**", "**>=**", "**<**", "**<=**", "**like**", "**not like**"
-
-
+* "_exfuc_" supports "**isnull**", "**pyszm**"
