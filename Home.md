@@ -4,10 +4,10 @@ The full query clause format:
 ------------
 ```javascript
 {
-    "operator": "like",
     "condition": "or",
-    "value": "YUN",
     "fieldname": "cusname",
+    "operator": "like",
+    "value": "YUN",
     "exfuc": {
         "name": "isnull",
         "params": ["bYUNb"]
